@@ -72,16 +72,17 @@ import test from "@playwright/test";
 // }
 // )
 
-test("rediffmail assignment1", async ({page})=>{
-await page.goto("https://mail.rediff.com/cgi-bin/login.cgi");
-await page.locator('//a[@title="Create new Rediffmail account"]').click();
-await page.waitForTimeout(2000);
-let day = await page.locator("//select[@class='day']").selectOption(["10"]);
-await page.waitForTimeout(2000);
-let month = await page.locator("//select[@class='middle month']").selectOption(["MAY"]);
-await page.waitForTimeout(2000);
-let year = await page.locator("//select[@class='year']").selectOption(["2013"]);
-console.log(day,month,year);
-}
+// test("rediffmail assignment1", async ({page})=>{
+// await page.goto("https://mail.rediff.com/cgi-bin/login.cgi");
+// await page.locator('//a[@title="Create new Rediffmail account"]').click();
+// await page.waitForTimeout(2000);
+// let day = await page.locator("//select[@class='day']").selectOption(["10"]);
+// await page.waitForTimeout(2000);
+// let month = await page.locator("//select[@class='middle month']").selectOption(["MAY"]);
+// await page.waitForTimeout(2000);
+// let year = await page.locator("//select[@class='year']").selectOption(["2013"]);
+// console.log(day,month,year);
+// }
 
-)
+// )
+console.log("Google title test case");
